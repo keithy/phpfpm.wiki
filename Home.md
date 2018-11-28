@@ -4,7 +4,7 @@
 * Architecture agnositic: arm, x86 etc.
 * Built on Alpine for small size, speed, and security.
 * Suitable for perfectionists and production.
-* Developer, Staging and Production configuration.
+* Developer, Staging and Production configuration options.
 * PHP 5.6,7.1,7.2,7.3rc
 * Up there wth [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
 * Supporting [Bedrock](https://roots.io/bedrock/) 
