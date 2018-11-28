@@ -7,7 +7,7 @@
 * PHP 5.6,7.1,7.2,7.3rc
 * Up there wth [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
 * Supporting [Bedrock](https://roots.io/bedrock/) 
-* Support the Bleeding Edge - php release candidates (php in alpine packages is usually behind)
+* Support the Bleeding Edge (alpine packages are usually behind)
 * Best practice USER policy.
 
 # Customers/Audience
