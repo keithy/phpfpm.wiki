@@ -1,6 +1,7 @@
 # Ambition to be the best **phpfpm** container available
 
 * Platform validation tests!
+* arm and x86
 * Built on Alpine for small size, speed, and security.
 * Suitable for perfectionists and production.
 * Developer, Staging and Production configuration.
