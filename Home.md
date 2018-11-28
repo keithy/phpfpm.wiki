@@ -10,6 +10,7 @@
 * Supporting [Bedrock](https://roots.io/bedrock/) 
 * Support the Bleeding Edge (alpine packages are usually behind)
 * Best practice USER policy.
+* Capture detailed knowledge needed to install extensions into php.
 
 # Customers/Audience
 * Would Rasmus use it?
