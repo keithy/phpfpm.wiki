@@ -1,3 +1,4 @@
+```
 https://github.com/docker-tienn/wordpress-bedrock
 (bug/oversite: fails to build and remove in a single layer)
 not yet varnish or supervisor s6?
@@ -11,3 +12,4 @@ Dont want redis in here - separate container plz
 https://hub.docker.com/r/iamdb/fpm-bedrock-wordpress/~/dockerfile/
 The daddy of them all Laradoc
 https://github.com/laradock/laradock/blob/master/php-fpm/Dockerfile
+```
