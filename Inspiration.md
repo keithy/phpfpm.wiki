@@ -13,3 +13,5 @@ https://hub.docker.com/r/iamdb/fpm-bedrock-wordpress/~/dockerfile/
 The daddy of them all Laradoc
 https://github.com/laradock/laradock/blob/master/php-fpm/Dockerfile
 ```
+* supervisor
+* varnish 
