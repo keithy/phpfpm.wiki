@@ -8,10 +8,10 @@
 * PHP 5.6,7.1,7.2,7.3rc
 * Up there wth [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
 * Supporting [Bedrock](https://roots.io/bedrock/) Wordpress. 
-* Support the Bleeding Edge (alpine packages are usually behind)
-* Best practice USER policy.
-* Capture detailed knowledge needed to install extensions into php.
-* Plan for **re-use** - the core of this container is a build script - not docker specific!
+* Support the full range: Legacy (5.6) to Bleeding Edge (alpine packages are usually behind)
+* Implement docker best practice USER policy.
+* Capture detailed knowledge needed to install extensions into all versions of php.
+* Plan for **re-use** - the know-how in this container is a build script - not docker specific!
 
 # Customers/Audience
 * Would Rasmus use it?
@@ -20,6 +20,6 @@
 
 # Target Deployment
 * Containers specified by docker-compose yaml
-* Composable systems built from docker-compose specifications.
-* Deployment via Docker swarm(?)
+* Composable systems built by assembling docker-compose specifications.
+* Deployment via Docker swarm.
 * Deployment via other platforms (useful outside of docker)
