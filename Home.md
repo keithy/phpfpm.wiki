@@ -16,6 +16,7 @@
 # Customers/Audience
 * Would Rasmus use it?
 * Would [David Négrier](https://thecodingmachine.io/building_the_ultimate_general_purpose_php_docker_image) Use It?
+* Would Bret Fisher use it?
 
 # Target Deployment
 * Containers specified by docker-compose yaml
