@@ -11,7 +11,14 @@
 * Support the Bleeding Edge (alpine packages are usually behind)
 * Best practice USER policy.
 * Capture detailed knowledge needed to install extensions into php.
+* Plan for **re-use** - the core of this container is a build script - not docker specific!
 
 # Customers/Audience
 * Would Rasmus use it?
 * Would [David Négrier](https://thecodingmachine.io/building_the_ultimate_general_purpose_php_docker_image) Use It?
+
+# Target Deployment
+* Containers specified by docker-compose yaml
+* Composable systems built from docker-compose specifications.
+* Deployment via Docker swarm(?)
+* Deployment via other platforms (useful outside of docker)
