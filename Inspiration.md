@@ -1,0 +1,13 @@
+https://github.com/docker-tienn/wordpress-bedrock
+(bug/oversite: fails to build and remove in a single layer)
+not yet varnish or supervisor s6?
+nginx has its own container
+soap √
+todo wp/bedrock
+https://hub.docker.com/r/lyberteam/php-7.1.4-fpm-alpine/~/dockerfile/
+make mcrypt optional (who needs it?)
+√soap 
+Dont want redis in here - separate container plz
+https://hub.docker.com/r/iamdb/fpm-bedrock-wordpress/~/dockerfile/
+The daddy of them all Laradoc
+https://github.com/laradock/laradock/blob/master/php-fpm/Dockerfile
