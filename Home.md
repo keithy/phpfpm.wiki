@@ -1,12 +1,20 @@
 # Ambition to be the best **phpfpm** container available
 
 * Platform validation tests!
+    * Essential antidote for PHP's white screen of death. 
+    * Check everything works independently of your application.
+    * Platform tests have no dependencies on phpunit/composer etc.
 * Architecture agnostic: arm, x86 etc.
 * Built on Alpine for small size, speed, and security.
 * Suitable for perfectionists and production.
 * Developer, Staging and Production configuration options.
 * PHP 5.6,7.1,7.2,7.3rc
-* Up there wth [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
+* Use canonical sources where possible
+    * The official docker php image is built from sources
+    * Build extensions from the latest of latests
+        * get bug fixes without waiting  
+        * Extension developers could use this container for testing.
+* Up there with [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
 * Supporting [Bedrock](https://roots.io/bedrock/) Wordpress. 
 * Support the full range: Legacy (5.6) to Bleeding Edge (alpine packages are usually behind)
 * Implement docker best practice USER policy.
@@ -17,6 +25,7 @@
 * Would Rasmus use it?
 * Would [David Négrier](https://thecodingmachine.io/building_the_ultimate_general_purpose_php_docker_image) Use It?
 * Would Bret Fisher use it?
+* Extension developers/maintainers?
 
 # Target Deployment
 * Containers specified by docker-compose yaml
