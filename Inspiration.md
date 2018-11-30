@@ -12,6 +12,8 @@ Dont want redis in here - separate container plz
 https://hub.docker.com/r/iamdb/fpm-bedrock-wordpress/~/dockerfile/
 The daddy of them all Laradoc
 https://github.com/laradock/laradock/blob/master/php-fpm/Dockerfile
+
+https://github.com/akalongman/dock-php/blob/master/fpm/7.0/Dockerfile
 ```
 * supervisor
 * varnish 
