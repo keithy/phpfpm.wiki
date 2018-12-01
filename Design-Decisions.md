@@ -12,9 +12,10 @@ Frequently we find Dockerfiles taking on numerous additional responsibilities, t
 
 Conclusion: The definition of how the container interfaces with the runtime can be provided by docker-compose and the rest can be moved into the application, the Dockerfile is effectively redundant and can be minimal.
 
-Not the only ones to think this: 
+Not the only ones to think like this: 
 * https://hub.docker.com/r/thecodingmachine/php/~/dockerfile/
 * https://stackoverflow.com/questions/37089162/docker-compose-volume-mount-before-run
+
 The Result: https://github.com/keithy/phpfpm/Dockerfile
 
 # Multi-stage or Single-stage builds
