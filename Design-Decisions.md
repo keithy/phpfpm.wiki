@@ -10,7 +10,7 @@ Example: using dynamic language with a graphical display and user interaction ru
 
 Frequently we find Dockerfiles taking on numerous additional responsibilities, they often include metadata (the creator, versions etc), interface definition (ports, volumes), an entire build environment without any tools/logs/debugging/intelligence, and only a single invocation option.
 
-Conclusion: The definition of how the container interfaces with the runtime can be provided by docker-compose and the rest can be moved into the application, the Dockerfile is effectively redundant and will be minimal.
+Conclusion: The definition of how the container interfaces with the runtime can be provided by docker-compose and the rest can be moved into the application, the Dockerfile is effectively redundant and can be minimal.
 
 Not the only ones to think this: https://hub.docker.com/r/thecodingmachine/php/~/dockerfile/
 The Result: https://github.com/keithy/phpfpm/Dockerfile
