@@ -15,5 +15,7 @@ https://github.com/laradock/laradock/blob/master/php-fpm/Dockerfile
 
 https://github.com/akalongman/dock-php/blob/master/fpm/7.0/Dockerfile
 ```
+#### Detailed Building Examples
+https://hub.docker.com/r/nyanpass/php5.5
 * supervisor
 * varnish 
