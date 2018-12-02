@@ -16,7 +16,7 @@
         * Extension developers could use this container for testing.
 * Up there with [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
 * Supporting [Bedrock](https://roots.io/bedrock/) Wordpress. 
-* Support the full range: Legacy (5.6) to Bleeding Edge (alpine packages are usually behind)
+* Support the full range: Legacy (5.5) to Bleeding Edge (alpine packages are usually behind)
 * Implement docker best practice USER policy.
 * Capture detailed knowledge needed to install extensions into all versions of php.
 * Plan for **re-use** - the know-how in this container is a build script - not docker specific!
