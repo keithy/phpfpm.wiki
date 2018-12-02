@@ -1,8 +1,10 @@
 For development/debugging run docker-compose from within the phpfpm directory,
 and it will use the docker-compose.yml file provided.
 
+Before building, choose the starting image in the `docker-compose.yml` by un-commenting the desired FROM: line from the official starting image of your choice.
+
 When `docker-compose up` is performed within this directory it will build and launch the 
-base image including the compiler and other build-dependencies, but without any of the optional modules.
+initial official image and build a base image including the compiler and other build-dependencies, but without any of the optional modules.
 
 Note the volume mount of the /build directory which persists your changes and allows you to edit the build scripts outside of the container.
 
@@ -12,14 +14,14 @@ the module whose build/compilation is under test. `(i.e. ADD_YAML=true) `
 Either go into the container specifying user 0, or execute that Buildfile directly e.g.:
  
 ```
-# #> docker exec -tiu 0 <id> /bin/sh /build/Buildfile.sh
+# #> docker exec -tiu 0 phpfpm_test_1 /bin/sh /build/Buildfile.sh
 ```
 To reset the image to the initial starting point: `dc up --force-recreate -d`
 ##### docker-compose.yml
 ```
 version:'2'
 services:
-  phpfpm:
+  test:
     entrypoint: ["sh", "-c", "sleep 2073600"] # for build development
 #   command: [ "php-fpm" ]
     image: phpfpm-alpine
