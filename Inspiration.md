@@ -21,3 +21,5 @@ https://github.com/akalongman/dock-php/blob/master/fpm/7.0/Dockerfile
 https://hub.docker.com/r/nyanpass/php5.5
 #### Other Comprehensive PHP-FPM Containers
 https://github.com/devilbox/docker-php-fpm
+#### PHP 5.4
+https://github.com/DyanGalih/alpine-php5.4-mysql
