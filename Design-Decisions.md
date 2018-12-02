@@ -1,10 +1,6 @@
 # Docker the anti-pattern?
 We agree on one thing: the Docker runtime environment is useful for packaging, testing, and deployment.
 
-However the whole idea of using configuration files to assemble a dynamic running environment feels like one of those impedance mismatches that is a fundamental mistake.
-
-Example: using dynamic language with a graphical display and user interaction running on a vm to create lots of static files which are transferred accross the network, compiled and run on a vm in a web-browser which provides a graphical display and user interaction. Eh? Surely no one would do it that way! (Yes the www is an anti-pattern.)
-
 * Docker-compose files define how containers interact with the Docker runtime. 
 * Dockerfiles define how the application within the container interfaces with Docker.
 
