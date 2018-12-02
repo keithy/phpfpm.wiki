@@ -11,10 +11,10 @@ Note the volume mount of the /build directory which persists your changes and al
 Edit the build file of your choice (e.g. Buildfile.sh) to select
 the module whose build/compilation is under test. `(i.e. ADD_YAML=true) `
 
-Either go into the container (specifying user 0), or execute that Buildfile directly e.g.:
+Either go into the container, or execute that Buildfile directly e.g.:
  
 ```
-# #> docker exec -tiu 0 phpfpm_test_1 /bin/sh /build/Buildfile.sh
+# #> docker exec -ti phpfpm_test_1 /bin/sh /build/Buildfile.sh
 ```
 To reset the image to the initial starting point: `docker-compose up --force-recreate -d`
 
