@@ -15,6 +15,7 @@ Either go into the container specifying user 0, or execute that Buildfile direct
 # #> docker exec -tiu 0 <id> /bin/sh /build/Buildfile.sh
 ```
 To reset the image to the initial starting point: `dc up --force-recreate -d`
+##### docker-compose.yml
 ```
 version:'2'
 services:
