@@ -1,4 +1,4 @@
-For development/debugging run docker-compose from within the phpfpm directory,
+For development/debugging run `docker-compose up` from within the phpfpm directory,
 and it will use the docker-compose.yml file provided.
 
 Before building, choose the starting image in the `docker-compose.yml` by un-commenting the desired FROM: line from the official starting image of your choice.
