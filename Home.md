@@ -8,7 +8,7 @@
 * Built on Alpine for small size, speed, and security.
 * Suitable for perfectionists and production.
 * Developer, Staging and Production configuration options.
-* PHP 5.6,7.1,7.2,7.3rc
+* PHP 5.5,5.6,7.1,7.2,7.3rc
 * Use canonical sources where possible
     * The official docker php image is built from sources
     * Build extensions from the latest of latests
