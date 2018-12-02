@@ -1,4 +1,4 @@
-# Ambition to be the best **phpfpm** container available
+# Ambition to be a best of class **phpfpm** container
 
 * Platform validation tests!
     * Essential antidote for PHP's white screen of death. 
