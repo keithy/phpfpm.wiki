@@ -16,7 +16,9 @@ Either go into the container (specifying user 0), or execute that Buildfile dire
 ```
 # #> docker exec -tiu 0 phpfpm_test_1 /bin/sh /build/Buildfile.sh
 ```
-To reset the image to the initial starting point: `dc up --force-recreate -d`
+To reset the image to the initial starting point: `docker-compose up --force-recreate -d`
+
+To rebuild the base image: `docker-compose build --no-cache test`
 ##### docker-compose.yml
 ```
 version:'2'
