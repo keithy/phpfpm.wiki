@@ -1,3 +1,11 @@
+# Simplicity Simplicity Wherefore Art Thou
+Existing solutions can be very complex (e.g. [mlocati/docker-php-extension-installer](https://github.com/mlocati/docker-php-extension-installer/blob/master/install-php-extensions) )
+* All URLs are in a single file (rather than having a file for each php version)
+* Extensions are installed one by one
+* Extension installation code is in one place for all versions of PHP
+* Simple pattern for selecting code based upon PHP version
+    * Uses Case pattern matching on PHP_VERSION
+    * Case is supported by buzybox's ash (patterm matching in if statements is not)
 # Docker the anti-pattern?
 We agree on one thing: the Docker runtime environment is useful for packaging, testing, and deployment.
 
