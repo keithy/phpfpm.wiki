@@ -1,6 +1,7 @@
 # Simplicity Simplicity Wherefore Art Thou...
 Existing solutions can be very complex (e.g. [mlocati/docker-php-extension-installer](https://github.com/mlocati/docker-php-extension-installer/blob/master/install-php-extensions) )
-* All URLs in a single file
+Keeping things simple by:
+* Keep all URLs in a single file
     * (rather than having a file of urls for each php version)
 * Extension installation code is in one place for all versions of PHP
     * Extensions are installed one by one
