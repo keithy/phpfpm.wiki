@@ -23,3 +23,5 @@ https://hub.docker.com/r/nyanpass/php5.5
 https://github.com/devilbox/docker-php-fpm
 #### PHP 5.4
 https://github.com/DyanGalih/alpine-php5.4-mysql
+
+https://github.com/mlocati/docker-php-extension-installer/blob/master/install-php-extensions
