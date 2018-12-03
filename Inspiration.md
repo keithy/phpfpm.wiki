@@ -25,3 +25,5 @@ https://github.com/devilbox/docker-php-fpm
 https://github.com/DyanGalih/alpine-php5.4-mysql
 
 https://github.com/mlocati/docker-php-extension-installer/blob/master/install-php-extensions
+#### PHP 7 with everyting you need alpine
+https://gist.github.com/petronetto/d594594068079a736341366ae9509e07
