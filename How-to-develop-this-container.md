@@ -1,10 +1,10 @@
-For development/debugging run `docker-compose up` from within the phpfpm directory,
+For development/debugging run `docker-compose up test` from within the phpfpm directory,
 and it will use the docker-compose.yml file provided.
 
 Before building, choose the starting image in the `docker-compose.yml` by un-commenting the desired FROM: line.
 
-When `docker-compose up` is performed within this directory it will build and launch the 
-initial official image and build a base image including the compiler and other build-dependencies, but without any of the optional modules.
+When `docker-compose up test` is performed within this directory it will build and launch the 
+chosen official image and build a base image including the compiler and other build-dependencies, but without any of the optional modules.
 
 Note the volume mount of the /build directory which persists your changes and allows you to edit the build scripts outside of the container.
 
@@ -16,7 +16,7 @@ Either go into the container, or execute that Buildfile directly e.g.:
 ```
 # #> docker exec -ti phpfpm_test_1 /bin/sh /build/Buildfile.sh
 ```
-To reset the image to the initial starting point: `docker-compose up --force-recreate -d`
+To reset the image to the initial starting point: `docker-compose up --force-recreate -d test`
 
 To rebuild the base image: `docker-compose build --no-cache test`
 ##### docker-compose.yml
