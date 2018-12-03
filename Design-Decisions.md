@@ -1,8 +1,9 @@
 # Simplicity Simplicity Wherefore Art Thou
 Existing solutions can be very complex (e.g. [mlocati/docker-php-extension-installer](https://github.com/mlocati/docker-php-extension-installer/blob/master/install-php-extensions) )
-* All URLs are in a single file (rather than having a file for each php version)
-* Extensions are installed one by one
+* All URLs in a single file
+    * (rather than having a file of urls for each php version)
 * Extension installation code is in one place for all versions of PHP
+    * Extensions are installed one by one
 * Simple pattern for selecting code based upon PHP version
     * Uses Case pattern matching on PHP_VERSION
     * Case is supported by buzybox's ash (patterm matching in if statements is not)
