@@ -1,6 +1,6 @@
 # Ambition to be a best of class **phpfpm** container
 * Easiest phpfpm container to customize, test, understand and maintain.
-* (to do) Platform validation tests (using kist)!
+* (to do) Platform validation tests (using [kist](https://github.com/keithy/kist))!
     * Essential antidote for PHP's white screen of death. 
     * Check everything works independently of your application.
     * Platform tests have no dependencies on phpunit/composer etc.
