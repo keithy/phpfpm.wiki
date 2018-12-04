@@ -11,7 +11,7 @@
 * PHP 5.5,5.6,7.1,7.2,7.3rc
 * Use canonical sources where possible
     * The official docker php image is built from sources
-    * Build extensions from the latest of latests
+    * Build extensions from the latest of latests (to support RC asap)
         * get bug fixes without waiting  
         * Extension developers could use this container for testing.
 * Up there with [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
