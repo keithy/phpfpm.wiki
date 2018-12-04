@@ -13,7 +13,7 @@
     * The official docker php image is built from sources
     * Build extensions from the latest of latests (to support RC asap)
         * get bug fixes without waiting  
-        * Extension developers could use this container for testing.
+        * Bug reporters/Extension developers could use this container (supplying tests) for testing/reporting.
 * Up there with [Laradoc](https://github.com/laradock/laradock)'s php-fpm (but alpine) 
 * Supporting [Bedrock](https://roots.io/bedrock/) Wordpress. 
 * Support the full range: Legacy (5.5) to Bleeding Edge.
