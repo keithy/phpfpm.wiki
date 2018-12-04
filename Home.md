@@ -1,6 +1,6 @@
 # Ambition to be a best of class **phpfpm** container
 * Easiest phpfpm container to customize, test, understand and maintain.
-* Platform validation tests!
+* (to do) Platform validation tests!
     * Essential antidote for PHP's white screen of death. 
     * Check everything works independently of your application.
     * Platform tests have no dependencies on phpunit/composer etc.
